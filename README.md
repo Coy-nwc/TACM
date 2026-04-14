@@ -150,7 +150,9 @@ Experimental research prototype. Shared to document the idea, the implementation
 
 **KIM MIN SUNG (Coy)** — Project Lead & CEO at New World Computing (NWC)
 
-Based in South Korea.
+New World Computing (NWC) is a small two-person team based in South Korea, still in the early stages of building. We're exploring memory-augmented AI systems with limited resources, and this PoC is one of our first public steps.
+
+If you're interested in this direction or can offer compute resources for further experiments, feel free to reach out.
 
 ## Contact
 
